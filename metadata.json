@@ -1,0 +1,5 @@
+{
+  "name": "Timeline Visits Visualizer",
+  "description": "A responsive 24-hour timeline visualization merging close visit events without using absolute positioning or resizing listeners.",
+  "requestFramePermissions": []
+}
